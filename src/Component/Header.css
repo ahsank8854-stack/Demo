@@ -1,0 +1,14 @@
+.custom{
+    display: flex;
+    justify-content: center;
+    gap: 4rem !important;
+    background-color: rgb(55, 140, 252);
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+
+}
+.pro{
+    color: white;
+}

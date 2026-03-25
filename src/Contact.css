@@ -1,0 +1,47 @@
+.contact {
+  width: 100%;
+}
+
+/* Top Section */
+.contact-hero {
+  text-align: center;
+  padding: 50px;
+  background: #f5f5f5;
+}
+
+.contact-hero h1 {
+  font-size: 40px;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+/* Left Info */
+.contact-info {
+  max-width: 300px;
+}
+
+/* Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.contact-form button {
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
